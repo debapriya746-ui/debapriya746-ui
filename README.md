@@ -13,7 +13,8 @@ I build end-to-end data science projects that are rigorous, interpretable, and d
 | Project | What it does | Stack |
 |---|---|---|
 | [**WattWise**](https://github.com/debapriya746-ui/wattwise) | Agentic electricity-bill estimator: LLM agent with tool-calling, custom MCP server, agent evals and guardrails. [Live demo](https://wattwise-3lsuu34eyh3bwo4hgfvqrd.streamlit.app/) | Python, Google ADK, MCP, Streamlit |
-| [**Smarter Subrogation**](https://github.com/debapriya746-ui/travelers-subrogation-model) | Travelers Modeling Competition 2025: predicts which insurance claims are recoverable | LightGBM, Optuna, isotonic calibration |
+| [**Predicting Which Auto-Insurance Quotes Become Policies**](https://github.com/debapriya746-ui/auto-insurance-quote-conversion) | Travelers Modeling Competition 2026: ranks quotes by likelihood to convert; 0.707 private-leaderboard AUC, 2.6× top-decile lift | CatBoost, XGBoost, EBM, SHAP |
+| [**Finding Recoverable Auto-Insurance Claims (Subrogation)**](https://github.com/debapriya746-ui/finding-recoverable-auto-insurance-claims) | Travelers Modeling Competition 2025: predicts which claims can be recovered from the at-fault party | LightGBM, Optuna, isotonic calibration |
 | [**India Climate Forecasting 2025**](https://github.com/debapriya746-ui/India-Climate-Forecasting-2025) | Dual-stream forecasting of temperature (SARIMA) and rainfall (Poisson gradient boosting) for 10 cities | statsmodels, scikit-learn, LLaMA 3.3 |
 
 ## 🔬 Currently
