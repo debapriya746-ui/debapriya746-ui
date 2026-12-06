@@ -6,7 +6,7 @@
 
 I build end-to-end data science projects that are rigorous, interpretable, and deployable — from forecasting and insurance risk models to LLM agents. Before data science, I spent three years in experimental condensed-matter physics research.
 
-🎯 **Actively seeking Data Science internships.**
+🎯 **Actively seeking Data Science internships.** See my work at **[debapriya746-ui.github.io](https://debapriya746-ui.github.io/)**
 
 ## 🔭 Featured projects
 
@@ -29,4 +29,4 @@ I build end-to-end data science projects that are rigorous, interpretable, and d
 
 ## 📫 Connect
 
-[LinkedIn](https://www.linkedin.com/in/debapriya-chatterjee-28318723a/)
+🌐 [Portfolio](https://debapriya746-ui.github.io/) · [LinkedIn](https://www.linkedin.com/in/debapriya-chatterjee-28318723a/)
